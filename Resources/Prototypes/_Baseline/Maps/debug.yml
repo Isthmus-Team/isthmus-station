@@ -22,6 +22,7 @@
     Dev:
       stationProto: StandardNanotrasenStation
       components:
+        - type: StationBiome # Rewa-Edit
         - type: StationNameSetup
           mapNameTemplate: "Dev"
         - type: StationJobs
